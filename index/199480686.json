@@ -1,16 +1,1 @@
-{
-  "public-repo": {
-    "id": 1502750412,
-    "node_id": "R_kgDOWZImzA",
-    "name": "public-repo",
-    "full_name": "gh-app-tests/public-repo",
-    "private": false
-  },
-  "repo-target": {
-    "id": 1502435975,
-    "node_id": "R_kgDOWY1ahw",
-    "name": "repo-target",
-    "full_name": "gh-app-tests/repo-target",
-    "private": false
-  }
-}
+{}
