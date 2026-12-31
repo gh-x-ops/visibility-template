@@ -1,0 +1,30 @@
+{
+  "blocks-dev": {
+    "id": 677777110,
+    "node_id": "R_kgDOKGYO1g",
+    "name": "blocks-dev",
+    "full_name": "dynblocks/blocks-dev",
+    "private": false
+  },
+  "blocks-examples": {
+    "id": 677774775,
+    "node_id": "R_kgDOKGYFtw",
+    "name": "blocks-examples",
+    "full_name": "dynblocks/blocks-examples",
+    "private": false
+  },
+  "blocks-runtime": {
+    "id": 677777657,
+    "node_id": "R_kgDOKGYQ-Q",
+    "name": "blocks-runtime",
+    "full_name": "dynblocks/blocks-runtime",
+    "private": false
+  },
+  "history-blocks": {
+    "id": 677777545,
+    "node_id": "R_kgDOKGYQiQ",
+    "name": "history-blocks",
+    "full_name": "dynblocks/history-blocks",
+    "private": false
+  }
+}
