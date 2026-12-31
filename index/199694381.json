@@ -1,0 +1,30 @@
+{
+  "cdc-email-confirmation": {
+    "id": 567275914,
+    "node_id": "R_kgDOIc_xig",
+    "name": "cdc-email-confirmation",
+    "full_name": "dynidp/cdc-email-confirmation",
+    "private": false
+  },
+  "dr.web": {
+    "id": 571181266,
+    "node_id": "R_kgDOIguI0g",
+    "name": "dr.web",
+    "full_name": "dynidp/dr.web",
+    "private": false
+  },
+  "dynamic-client-registration-web": {
+    "id": 571287808,
+    "node_id": "R_kgDOIg0pAA",
+    "name": "dynamic-client-registration-web",
+    "full_name": "dynidp/dynamic-client-registration-web",
+    "private": false
+  },
+  "idp.gigya": {
+    "id": 565884100,
+    "node_id": "R_kgDOIbq0xA",
+    "name": "idp.gigya",
+    "full_name": "dynidp/idp.gigya",
+    "private": false
+  }
+}
