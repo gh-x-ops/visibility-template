@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "id": 1103442457,
+    "node_id": "R_kgDOQcUyGQ",
+    "name": "dev",
+    "full_name": "cds-zon/dev",
+    "private": false
+  },
+  "nodejs-kyma-template": {
+    "id": 1061307712,
+    "node_id": "R_kgDOP0JFQA",
+    "name": "nodejs-kyma-template",
+    "full_name": "cds-zon/nodejs-kyma-template",
+    "private": false
+  },
+  "scai-diagrams": {
+    "id": 1132784060,
+    "node_id": "R_kgDOQ4TpvA",
+    "name": "scai-diagrams",
+    "full_name": "cds-zon/scai-diagrams",
+    "private": false
+  }
+}
