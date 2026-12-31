@@ -1,0 +1,16 @@
+{
+  "codex": {
+    "id": 1024947487,
+    "node_id": "R_kgDOPRd1Hw",
+    "name": "codex",
+    "full_name": "agent-cx/codex",
+    "private": false
+  },
+  "knowledge-collector": {
+    "id": 1030098833,
+    "node_id": "R_kgDOPWYPkQ",
+    "name": "knowledge-collector",
+    "full_name": "agent-cx/knowledge-collector",
+    "private": false
+  }
+}
