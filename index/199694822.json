@@ -1,0 +1,51 @@
+{
+  "b2b-portal": {
+    "id": 568533300,
+    "node_id": "R_kgDOIeMhNA",
+    "name": "b2b-portal",
+    "full_name": "sap-cdc-starters/b2b-portal",
+    "private": false
+  },
+  "clp.child": {
+    "id": 602283587,
+    "node_id": "R_kgDOI-YeQw",
+    "name": "clp.child",
+    "full_name": "sap-cdc-starters/clp.child",
+    "private": false
+  },
+  "custom-screen-set": {
+    "id": 766426844,
+    "node_id": "R_kgDOLa6-3A",
+    "name": "custom-screen-set",
+    "full_name": "sap-cdc-starters/custom-screen-set",
+    "private": false
+  },
+  "email-confirmation": {
+    "id": 567326511,
+    "node_id": "R_kgDOIdC3Lw",
+    "name": "email-confirmation",
+    "full_name": "sap-cdc-starters/email-confirmation",
+    "private": false
+  },
+  "gigya-with-vite": {
+    "id": 755439570,
+    "node_id": "R_kgDOLQcX0g",
+    "name": "gigya-with-vite",
+    "full_name": "sap-cdc-starters/gigya-with-vite",
+    "private": false
+  },
+  "login-with-hosted-idp": {
+    "id": 567327177,
+    "node_id": "R_kgDOIdC5yQ",
+    "name": "login-with-hosted-idp",
+    "full_name": "sap-cdc-starters/login-with-hosted-idp",
+    "private": false
+  },
+  "updates-stream": {
+    "id": 569911332,
+    "node_id": "R_kgDOIfgoJA",
+    "name": "updates-stream",
+    "full_name": "sap-cdc-starters/updates-stream",
+    "private": false
+  }
+}
