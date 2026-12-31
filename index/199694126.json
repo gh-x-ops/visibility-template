@@ -1,0 +1,23 @@
+{
+  "books": {
+    "id": 912845828,
+    "node_id": "R_kgDONmjsBA",
+    "name": "books",
+    "full_name": "cdc-btp/books",
+    "private": false
+  },
+  "btp-user-management-microservice": {
+    "id": 911609119,
+    "node_id": "R_kgDONlYNHw",
+    "name": "btp-user-management-microservice",
+    "full_name": "cdc-btp/btp-user-management-microservice",
+    "private": false
+  },
+  "cloud-cap-samples": {
+    "id": 915580482,
+    "node_id": "R_kgDONpKmQg",
+    "name": "cloud-cap-samples",
+    "full_name": "cdc-btp/cloud-cap-samples",
+    "private": false
+  }
+}
