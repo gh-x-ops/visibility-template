@@ -1,0 +1,65 @@
+{
+  "auth-screenset-debugger": {
+    "id": 568387823,
+    "node_id": "R_kgDOIeDo7w",
+    "name": "auth-screenset-debugger",
+    "full_name": "with-gigya/auth-screenset-debugger",
+    "private": false
+  },
+  "boombuy-dimension": {
+    "id": 365481773,
+    "node_id": "MDEwOlJlcG9zaXRvcnkzNjU0ODE3NzM=",
+    "name": "boombuy-dimension",
+    "full_name": "with-gigya/boombuy-dimension",
+    "private": false
+  },
+  "external-doi": {
+    "id": 870414565,
+    "node_id": "R_kgDOM-F45Q",
+    "name": "external-doi",
+    "full_name": "with-gigya/external-doi",
+    "private": false
+  },
+  "gatsby-gigya-id": {
+    "id": 365630192,
+    "node_id": "MDEwOlJlcG9zaXRvcnkzNjU2MzAxOTI=",
+    "name": "gatsby-gigya-id",
+    "full_name": "with-gigya/gatsby-gigya-id",
+    "private": false
+  },
+  "gigya-invitation-sw": {
+    "id": 1168005900,
+    "node_id": "R_kgDORZ5bDA",
+    "name": "gigya-invitation-sw",
+    "full_name": "with-gigya/gigya-invitation-sw",
+    "private": false
+  },
+  "gigya-notify-login": {
+    "id": 694640659,
+    "node_id": "R_kgDOKWdgEw",
+    "name": "gigya-notify-login",
+    "full_name": "with-gigya/gigya-notify-login",
+    "private": false
+  },
+  "Google-One-Tap-w-t-gigya-vite": {
+    "id": 628531979,
+    "node_id": "R_kgDOJXajCw",
+    "name": "Google-One-Tap-w-t-gigya-vite",
+    "full_name": "with-gigya/Google-One-Tap-w-t-gigya-vite",
+    "private": false
+  },
+  "react-gigya-id": {
+    "id": 365595436,
+    "node_id": "MDEwOlJlcG9zaXRvcnkzNjU1OTU0MzY=",
+    "name": "react-gigya-id",
+    "full_name": "with-gigya/react-gigya-id",
+    "private": false
+  },
+  "stencil-gigya-store": {
+    "id": 589704515,
+    "node_id": "R_kgDOIyYtQw",
+    "name": "stencil-gigya-store",
+    "full_name": "with-gigya/stencil-gigya-store",
+    "private": false
+  }
+}
